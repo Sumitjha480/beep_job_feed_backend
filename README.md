@@ -2,7 +2,7 @@
 
 
 A small Python job feed. `jobfeed/feed.py` cleans `data/jobs.json` (325 fictional posts) into a fresher-only feed.
-Run the tests: `pip install pytest && pytest -q`. See `ISSUE.md` for the assignment details.
+Run the tests: `python -m pip install pytest && python -m pytest -q`. See `ISSUE.md` for the assignment details.
 
 
 Run the backend: from this directory, use `python -m jobfeed.server`. It listens on
